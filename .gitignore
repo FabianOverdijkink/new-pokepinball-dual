@@ -1,0 +1,8 @@
+*.apk
+*.apk.part
+*.apk.tmp
+*.idsig
+work/
+native/out/
+__pycache__/
+key/
